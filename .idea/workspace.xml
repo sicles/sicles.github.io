@@ -5,7 +5,8 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="48dca869-4a8d-4312-9603-9a4fd77c5233" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/left-sidebar.html" beforeDir="false" afterPath="$PROJECT_DIR$/left-sidebar.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/index.html" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -27,6 +28,65 @@
   <component name="HighlightingSettingsPerFile">
     <setting file="jar://$APPLICATION_HOME_DIR$/lib/app.jar!/resources/html5-schema/html5/common.rnc" root0="FORCE_HIGHLIGHTING" />
   </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.2679433656340733" />
+      <entry key="MS500" value="1.7684375906440062" />
+      <entry key="S2" value="1.9362725363204194" />
+      <entry key="S5" value="1.9764508334459991" />
+      <entry key="S10" value="2.0446251866182923" />
+      <entry key="S30" value="3.004942815636191" />
+      <entry key="S60" value="5.937126394312615" />
+      <entry key="M2" value="15.52889426335653" />
+      <entry key="M5" value="46.45122406283449" />
+      <entry key="M10" value="77.4511603541239" />
+      <entry key="M15" value="93.75232695589688" />
+      <entry key="M30" value="114.73568899412629" />
+      <entry key="H1" value="127.4616130613547" />
+      <entry key="H2" value="134.48689314274185" />
+      <entry key="H4" value="138.18014213413892" />
+      <entry key="D1" value="141.35435953605284" />
+      <entry key="W1" value="141.90754257151843" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="0.0" />
+      <entry key="S60" value="0.0" />
+      <entry key="M2" value="0.0" />
+      <entry key="M5" value="0.0" />
+      <entry key="M10" value="0.0" />
+      <entry key="M15" value="0.0" />
+      <entry key="M30" value="0.0" />
+      <entry key="H1" value="0.0" />
+      <entry key="H2" value="0.0" />
+      <entry key="H4" value="0.0" />
+      <entry key="D1" value="0.0" />
+      <entry key="W1" value="0.0" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.6190294284136265" />
+      <entry key="MS500" value="1.5529130522115588" />
+      <entry key="S2" value="1.875710196751589" />
+      <entry key="S5" value="1.9516134393217346" />
+      <entry key="S10" value="2.0317074498957806" />
+      <entry key="S30" value="2.9949474827465554" />
+      <entry key="S60" value="5.924334827298112" />
+      <entry key="M2" value="15.513906925200368" />
+      <entry key="M5" value="46.43540030572593" />
+      <entry key="M10" value="77.43793819299283" />
+      <entry key="M15" value="93.74155455630623" />
+      <entry key="M30" value="114.72900448049131" />
+      <entry key="H1" value="127.45786816798814" />
+      <entry key="H2" value="134.48490828188903" />
+      <entry key="H4" value="138.17911998468315" />
+      <entry key="D1" value="141.35418490566818" />
+      <entry key="W1" value="141.90751751776068" />
+    </decayedShown>
+  </component>
   <component name="ProjectColorInfo">{
   &quot;customColor&quot;: &quot;&quot;,
   &quot;associatedIndex&quot;: 6
@@ -41,17 +101,29 @@
     &quot;DefaultHtmlFileTemplate&quot;: &quot;HTML File&quot;,
     &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
     &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;com.jetbrains.opentelemetry.toolwindow.stripe.promo&quot;: &quot;true&quot;,
     &quot;git-widget-placeholder&quot;: &quot;main&quot;,
     &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
+    &quot;javascript.preferred.runtime.type.id&quot;: &quot;node&quot;,
+    &quot;last_opened_file_path&quot;: &quot;G:/GitHub/Repos/Portfolio/sicles.github.io&quot;,
     &quot;list.type.of.created.stylesheet&quot;: &quot;CSS&quot;,
     &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
     &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
     &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
     &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
     &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.pluginManager&quot;,
     &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   }
 }</component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-56aff7b04f6f-JavaScript-WS-263.7307.348" />
+      </set>
+    </attachedChunks>
+  </component>
   <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
   <component name="TaskManager">
     <task active="true" id="Default" summary="Default task">
@@ -71,6 +143,10 @@
       <workItem from="1744190816954" duration="135000" />
       <workItem from="1744194821219" duration="10000" />
       <workItem from="1744199621781" duration="1974000" />
+      <workItem from="1744202032228" duration="334000" />
+      <workItem from="1795951836626" duration="182000" />
+      <workItem from="1795952040666" duration="3934000" />
+      <workItem from="1795988643572" duration="1367000" />
     </task>
     <servers />
   </component>
