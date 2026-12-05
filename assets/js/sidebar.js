@@ -6,7 +6,7 @@
     
     // Check if sidebar already loaded
     if (!sidebar) {
-        fetch("left-sidebar.html")
+        fetch("/left-sidebar.html")
             .then(response => response.text())
             .then(data => {
                 let sidebarContainer = document.createElement("div");
@@ -25,8 +25,6 @@
     {
         sidebar.style.width = "250px";
     }
-    
-    document.getElementById("sidebar").style.width = "250px";
 }
 
 function closeSidebar()
@@ -41,7 +39,7 @@ function closeSidebar()
         // reactivate button
         setTimeout(() => {
             if (openButton) openButton.style.display = "block";
-        }, 500);
+        }, 250);
     }
 }
 

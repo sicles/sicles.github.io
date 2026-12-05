@@ -5,8 +5,37 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="48dca869-4a8d-4312-9603-9a4fd77c5233" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/blog.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/linktree.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/sicles.github.io.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/sicles.github.io.iml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/README.txt" beforeDir="false" afterPath="$PROJECT_DIR$/README.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/css/images/bg.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/css/images/bg2.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/css/images/bg3.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/css/images/bg4.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/css/images/bg5.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/css/images/brushed-alum-dark.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/css/main.css" beforeDir="false" afterPath="$PROJECT_DIR$/assets/css/main.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/js/breakpoints.min.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/js/browser.min.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/js/jquery.dropotron.min.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/js/jquery.min.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/js/main.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/js/sidebar.js" beforeDir="false" afterPath="$PROJECT_DIR$/assets/js/sidebar.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/js/util.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/sass/libs/_breakpoints.scss" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/sass/libs/_functions.scss" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/sass/libs/_html-grid.scss" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/sass/libs/_mixins.scss" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/sass/libs/_vars.scss" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/sass/libs/_vendor.scss" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/sass/main.scss" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gifs/pixelprogrammer.gif" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/index.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/left-sidebar.html" beforeDir="false" afterPath="$PROJECT_DIR$/left-sidebar.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/no-sidebar.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/right-sidebar.html" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -17,8 +46,8 @@
     <option name="RECENT_TEMPLATES">
       <list>
         <option value="JavaScript File" />
-        <option value="HTML File" />
         <option value="CSS File" />
+        <option value="HTML File" />
       </list>
     </option>
   </component>
@@ -30,61 +59,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.2679433656340733" />
-      <entry key="MS500" value="1.7684375906440062" />
-      <entry key="S2" value="1.9362725363204194" />
-      <entry key="S5" value="1.9764508334459991" />
-      <entry key="S10" value="2.0446251866182923" />
-      <entry key="S30" value="3.004942815636191" />
-      <entry key="S60" value="5.937126394312615" />
-      <entry key="M2" value="15.52889426335653" />
-      <entry key="M5" value="46.45122406283449" />
-      <entry key="M10" value="77.4511603541239" />
-      <entry key="M15" value="93.75232695589688" />
-      <entry key="M30" value="114.73568899412629" />
-      <entry key="H1" value="127.4616130613547" />
-      <entry key="H2" value="134.48689314274185" />
-      <entry key="H4" value="138.18014213413892" />
-      <entry key="D1" value="141.35435953605284" />
-      <entry key="W1" value="141.90754257151843" />
+      <entry key="MS100" value="1.0000000000000109" />
+      <entry key="MS500" value="1.001608576231867" />
+      <entry key="S2" value="1.2025322132187404" />
+      <entry key="S5" value="1.61910018779383" />
+      <entry key="S10" value="2.173452557169341" />
+      <entry key="S30" value="4.083233304694813" />
+      <entry key="S60" value="5.510252027293891" />
+      <entry key="M2" value="6.59078256362529" />
+      <entry key="M5" value="8.934384809255253" />
+      <entry key="M10" value="17.881773265368064" />
+      <entry key="M15" value="28.478082732058006" />
+      <entry key="M30" value="55.14088171614504" />
+      <entry key="H1" value="92.66488162104041" />
+      <entry key="H2" value="146.0907037723358" />
+      <entry key="H4" value="205.35911634898432" />
+      <entry key="D1" value="294.9531981620205" />
+      <entry key="W1" value="316.23695803210813" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="0.0" />
-      <entry key="S2" value="0.0" />
-      <entry key="S5" value="0.0" />
-      <entry key="S10" value="0.0" />
-      <entry key="S30" value="0.0" />
-      <entry key="S60" value="0.0" />
-      <entry key="M2" value="0.0" />
-      <entry key="M5" value="0.0" />
-      <entry key="M10" value="0.0" />
-      <entry key="M15" value="0.0" />
-      <entry key="M30" value="0.0" />
-      <entry key="H1" value="0.0" />
-      <entry key="H2" value="0.0" />
-      <entry key="H4" value="0.0" />
-      <entry key="D1" value="0.0" />
-      <entry key="W1" value="0.0" />
+      <entry key="MS100" value="1.0638868348345252E-176" />
+      <entry key="MS500" value="6.388208568074988E-36" />
+      <entry key="S2" value="1.5898083429634798E-9" />
+      <entry key="S5" value="3.0236944912192203E-4" />
+      <entry key="S10" value="0.017388773652041188" />
+      <entry key="S30" value="0.25907349550283854" />
+      <entry key="S60" value="0.5089947104331703" />
+      <entry key="M2" value="0.7150395002045207" />
+      <entry key="M5" value="1.0357521267219618" />
+      <entry key="M10" value="2.000773535237923" />
+      <entry key="M15" value="3.069323450452846" />
+      <entry key="M30" value="5.452298361793216" />
+      <entry key="H1" value="8.193361542813546" />
+      <entry key="H2" value="10.887383856938921" />
+      <entry key="H4" value="12.996809338326702" />
+      <entry key="D1" value="15.418388932977706" />
+      <entry key="W1" value="15.914612493809987" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.6190294284136265" />
-      <entry key="MS500" value="1.5529130522115588" />
-      <entry key="S2" value="1.875710196751589" />
-      <entry key="S5" value="1.9516134393217346" />
-      <entry key="S10" value="2.0317074498957806" />
-      <entry key="S30" value="2.9949474827465554" />
-      <entry key="S60" value="5.924334827298112" />
-      <entry key="M2" value="15.513906925200368" />
-      <entry key="M5" value="46.43540030572593" />
-      <entry key="M10" value="77.43793819299283" />
-      <entry key="M15" value="93.74155455630623" />
-      <entry key="M30" value="114.72900448049131" />
-      <entry key="H1" value="127.45786816798814" />
-      <entry key="H2" value="134.48490828188903" />
-      <entry key="H4" value="138.17911998468315" />
-      <entry key="D1" value="141.35418490566818" />
-      <entry key="W1" value="141.90751751776068" />
+      <entry key="MS100" value="0.8766057213160449" />
+      <entry key="MS500" value="0.9755819263375223" />
+      <entry key="S2" value="1.1949831777961724" />
+      <entry key="S5" value="1.615451159231499" />
+      <entry key="S10" value="2.187196511045166" />
+      <entry key="S30" value="4.33548106338953" />
+      <entry key="S60" value="6.013021210947901" />
+      <entry key="M2" value="7.3015509581780815" />
+      <entry key="M5" value="9.967245851430345" />
+      <entry key="M10" value="19.878426812536254" />
+      <entry key="M15" value="31.542498295502124" />
+      <entry key="M30" value="60.588063959288455" />
+      <entry key="H1" value="100.85379410854567" />
+      <entry key="H2" value="156.97456608530698" />
+      <entry key="H4" value="218.35348699562118" />
+      <entry key="D1" value="310.37101782311595" />
+      <entry key="W1" value="332.15148380746217" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -96,27 +125,34 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;DefaultHtmlFileTemplate&quot;: &quot;HTML File&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;com.jetbrains.opentelemetry.toolwindow.stripe.promo&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
-    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
-    &quot;javascript.preferred.runtime.type.id&quot;: &quot;node&quot;,
-    &quot;last_opened_file_path&quot;: &quot;G:/GitHub/Repos/Portfolio/sicles.github.io&quot;,
-    &quot;list.type.of.created.stylesheet&quot;: &quot;CSS&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.pluginManager&quot;,
-    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "DefaultHtmlFileTemplate": "HTML File",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "com.jetbrains.opentelemetry.toolwindow.stripe.promo": "true",
+    "git-widget-placeholder": "main",
+    "ignore.virus.scanning.warn.message": "true",
+    "javascript.preferred.runtime.type.id": "node",
+    "last_opened_file_path": "G:/GitHub/Repos/Portfolio/sicles.github.io",
+    "list.type.of.created.stylesheet": "CSS",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "preferences.pluginManager",
+    "vue.rearranger.settings.migration": "true"
   }
-}</component>
+}]]></component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="G:\GitHub\Repos\Portfolio\sicles.github.io\" />
+    </key>
+  </component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
@@ -146,7 +182,9 @@
       <workItem from="1744202032228" duration="334000" />
       <workItem from="1795951836626" duration="182000" />
       <workItem from="1795952040666" duration="3934000" />
-      <workItem from="1795988643572" duration="1367000" />
+      <workItem from="1795988643572" duration="2030000" />
+      <workItem from="1796469886707" duration="5901000" />
+      <workItem from="1796503032169" duration="9637000" />
     </task>
     <servers />
   </component>

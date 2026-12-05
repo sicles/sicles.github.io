@@ -1,1 +1,1 @@
-This portfolio uses the Dopetrope template provided by Html5 up.
+This portfolio uses the Dopetrope template provided by Html5up as a basis, though strongly modified.
