@@ -92,14 +92,34 @@ header {
 
 #banner {
 	position: relative;
-	margin: 4em 0 0 0;
-	padding: 8em 0;
-	background: #CCE8F4 url("../../images/pic01.jpg") no-repeat center center;
-	background-size: auto 100%;
+	margin: 0 0 0 0;
+	padding: 0 0 0 0;
+	min-height: 48em;
+	background: #000f;
 	text-align: center;
+	overflow: hidden;
+
+	display: flex;
+	justify-content: center;
+	align-items: flex-end;
+}
+
+#banner video {
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	min-width: 100%;
+	min-height: 100%;
+	width: auto;
+	height: auto;
+	transform: translate(-51.5%, -50%);
+	object-fit: cover;
+	z-index: 0;
 }
 
 #banner header {
+	position: relative;        /* needed so it stacks above the video */
+	z-index: 1;
 	display: inline-block;
 	padding: 2.5em 5em;
 	border-radius: 5px;
@@ -126,6 +146,13 @@ header {
 	position: relative;
 	padding: 4em 0;
 	background: #2c2c2c url("images/bg6.png");
+}
+
+p.inbetween
+{
+	position: relative;
+	text-align: center;
+	color: #fff;
 }
 
 /* Section heading with a line running behind it */
@@ -341,9 +368,7 @@ ul.contact li p {
 	text-align: center;
 }
 
-/* ==========================================================================
-   Sidebar (the markup for .sidebar / .closebtn is presumably built in sidebar.js)
-   ========================================================================== */
+/* Sidebar */
 
 .sidebar {
 	position: fixed;
@@ -416,9 +441,7 @@ ul.contact li p {
 	transition: all 0.3s ease-in-out;
 }
 
-/* ==========================================================================
-   Responsive
-   ========================================================================== */
+/* Responsive Elements */
 
 @media screen and (max-width: 1680px) {
 	body { font-size: 12pt; }
@@ -511,27 +534,143 @@ ul.contact li p {
 	gap: 1.5em;
 	padding: 0 0 1em 0;
 	margin: 0;
-	scroll-snap-type: x mandatory;
+	scroll-snap-type: x proximity;
 	-webkit-overflow-scrolling: touch;
 }
 
-.scroller > div {
-	flex: 0 0 320px;
-	width: 320px;
-	max-width: 85vw;
-	padding: 0;
-	margin: 0;
-	scroll-snap-align: start;
-}
-
-/* the template's .col-* classes set percentage widths; neutralize them */
-.scroller > div[class*="col-"] {
-	width: 320px;
-	max-width: 85vw;
-}
-
-.scroller .box iframe {
+/* Reel stuff */
+.idle-dim {
 	display: block;
+	margin: 0 auto;
 	width: 100%;
-	border: 0;
+	max-width: 420px;          /* idle size */
+	opacity: 0.45;
+	filter: grayscale(0.5);
+	border-radius: 6px;
+	cursor: pointer;
+	transition: max-width 0.4s ease, opacity 0.4s ease, filter 0.4s ease;
 }
+
+/* Engaged State */
+.idle-dim:hover,
+.idle-dim:focus,
+.idle-dim.is-active 
+{
+	max-width: 1400px;
+	opacity: 1;
+	filter: none;
+}
+
+/* Idle State */
+.idle-dim:not(.is-visible),
+.idle-dim:not(.is-visible) * 
+{
+	animation-play-state: paused !important;
+}
+
+@media (prefers-reduced-motion: reduce) 
+{
+	.idle-dim { transition: none; }
+}
+
+
+
+
+/* linktree */
+.background-image {
+	position: fixed;
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	object-position: center;
+	z-index: -1;
+	pointer-events: none;
+}
+
+/* clickable zones */
+.zone {
+	position: fixed;
+	z-index: 10;
+	display: block;
+	cursor: pointer;
+}
+
+
+.stage {
+	--w: 1920;
+	--h: 1080;
+	position: fixed;
+	left: 50%;
+	top: 50%;
+	transform: translate(-50%, -50%);
+	aspect-ratio: var(--w) / var(--h);
+
+	width: min(100vw, 100vh * var(--w) / var(--h));
+}
+
+/* debug only */
+/*body.debug .zone {*/
+/*	outline: 2px dashed red;*/
+/*	background: rgba(255, 0, 0, 0.2);*/
+/*}*/
+/*body.debug .zone::after {*/
+/*	content: attr(aria-label);*/
+/*	position: absolute;*/
+/*	top: 2px;*/
+/*	left: 4px;*/
+/*	font: 12px/1 monospace;*/
+/*	color: #fff;*/
+/*	background: #c00;*/
+/*	padding: 2px 4px;*/
+/*}*/
+
+/*blog stuff*/
+
+.blog-page {
+	background: #111;
+	color: #ddd;
+}
+
+.blog {
+	max-width: 42em;          /* comfortable reading width */
+	margin: 0 auto;
+	padding: 2em 1.25em 4em;
+	line-height: 1.7;
+}
+
+.blog-header {
+	margin-bottom: 3em;
+}
+.blog-header a { color: #aaa; text-decoration: none; }
+.blog-header a:hover { color: #fff; }
+.blog-header h1 { margin: 0.3em 0 0; color: #fff; }
+
+.entry {
+	margin-bottom: 4em;
+	padding-bottom: 3em;
+	border-bottom: 1px solid #333;
+	color: #eee;
+}
+.entry:last-of-type { border-bottom: 0; }
+
+.entry h2 { margin: 0; }
+.entry h2 a { color: #fff; text-decoration: none; }
+.entry h2 a:hover { text-decoration: underline; }
+.entry h3 { color: #fff; }
+
+.entry time {
+	display: block;
+	margin: 0.3em 0 1.5em;
+	font-size: 0.9em;
+	color: #888;
+}
+
+.entry img {
+	display: block;
+	max-width: 100%;          /* never wider than the column */
+	height: auto;
+	margin: 1.5em 0;
+	border-radius: 4px;
+}
+
+.entry a { color: #8cf; }
